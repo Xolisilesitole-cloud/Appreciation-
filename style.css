@@ -1,0 +1,181 @@
+/* Reset */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Page background */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #ffe5ec #fff8f0);
+    min-height: 100vh;
+    color: #5a3d2b;
+}
+
+/* Welcome Screen */
+#welcome-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    text-align: center;
+    padding: 20px;
+}
+
+.envelope-container {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    max-width: 600px;
+}
+
+/* Heart */
+.heart {
+    font-size: 5rem;
+    margin-bottom: 20px;
+    animation: pulse 1.5s infinite;
+}
+
+/* Heading */
+h1 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 3rem;
+    color: #e63946;
+    margin-bottom: 15px;
+}
+
+.envelope-container p {
+    font-size: 1.1rem;
+    margin-bottom: 25px;
+}
+
+/* Buttons */
+button {
+    background: #e63946;
+    color: white;
+    border: none;
+    padding: 14px 28px;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    background: #c1121f;
+    transform: translateY(-3px);
+}
+
+/* Hidden class */
+.hidden {
+    display: none;
+}
+
+/* Letter Section */
+#letter-section {
+    display: flex;
+    justify-content: center;
+    padding: 60px 20px;
+}
+
+/* Letter Design */
+.letter {
+    background: #fffaf0;
+    max-width: 800px;
+    width: 100%;
+    padding: 50px;
+    border-radius: 15px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.15);
+    line-height: 1.9;
+    animation: fadeIn 1.5s ease;
+}
+
+/* Letter Heading */
+.letter h2 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 3rem;
+    color: #e63946;
+    margin-bottom: 25px;
+}
+
+/* Paragraphs */
+.letter p {
+    margin-bottom: 20px;
+    font-size: 1.1rem;
+}
+
+/* Signature */
+.signature {
+    margin-top: 35px;
+    font-family: 'Great Vibes', cursive;
+    font-size: 2rem;
+    color: #d62828;
+}
+
+/* Surprise Area */
+#surpriseBtn {
+    margin-top: 20px;
+}
+
+#surpriseMessage {
+    margin-top: 30px;
+    padding: 20px;
+    background: #ffe5ec;
+    border-radius: 15px;
+    text-align: center;
+}
+
+#surpriseMessage h3 {
+    color: #d62828;
+    line-height: 1.8;
+}
+
+/* Heart Animation */
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.15);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+/* Fade In Animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+
+    h1 {
+        font-size: 2.2rem;
+    }
+
+    .letter {
+        padding: 30px;
+    }
+
+    .letter h2 {
+        font-size: 2.2rem;
+    }
+
+    .heart {
+        font-size: 4rem;
+    }
+}
